@@ -162,6 +162,9 @@
 @media(max-width:860px){.global-practice-grid{grid-template-columns:1fr}}
 
 #p05 section{padding:48px 0}#p05 figure{margin:0}#p05 figure img{max-height:440px;width:100%;object-fit:contain}#p05 figcaption{font-size:.85rem;margin-top:12px}.p05-controls{display:flex;gap:8px;flex-wrap:wrap}.p05-controls button{border:2px solid var(--navy);background:#fff;padding:6px 10px;border-radius:20px;cursor:pointer}.p05-controls button[aria-pressed="false"]{opacity:.45}.p05-chart{overflow-x:auto}.p05-chart svg{display:block;width:100%;min-width:570px}.lightbox{z-index:1200}
+
+.p10-shell{padding:0!important;background:#f5f8fc}.p10-layout{display:grid;grid-template-columns:minmax(210px,250px) minmax(0,1fr);align-items:start;max-width:1600px;margin:auto;gap:0;min-width:0}.p10-side{position:sticky;top:76px;align-self:start;max-height:calc(100vh - 76px);overflow:auto;background:#0b2e54;color:#fff;padding:23px 15px 25px;min-height:min(650px,calc(100vh - 76px));border-radius:0 0 18px 0}.p10-side small{display:block;color:#98d6d6;font-weight:800;font-size:.72rem;letter-spacing:.09em;text-transform:uppercase}.p10-side h3{color:#fff;font-size:1.08rem;margin:8px 0 13px;line-height:1.3}.p10-side p{color:#c9dfec;font-size:.8rem;margin:0 0 17px}.p10-side a{color:#dcecf5;display:flex;align-items:center;gap:10px;font-size:.85rem;font-weight:650;text-decoration:none;border-radius:9px;padding:11px 10px;margin:3px 0}.p10-side a span{color:#99cfce;font-size:.72rem;font-weight:800;min-width:17px}.p10-side a:hover,.p10-side a.p10-active{background:#1d536d;color:white}.p10-side a.p10-active{box-shadow:inset 3px 0 #f4c542}.p10-side hr{border:0;border-top:1px solid #3d6480;margin:16px 0}.p10-frame{width:100%;border:0;display:block;min-height:500px;height:1600px;overflow:hidden;background:#f5f8fc}.p10-media{width:min(1000px,95vw);max-height:92vh;border:0;border-radius:16px;padding:14px;color:#152237;background:#fff;box-shadow:0 20px 110px #12233d80}.p10-media::backdrop{background:#081c35dd}.p10-media-head{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:10px}.p10-media-head button{border:none;background:#e7eef4;color:#0b2e54;padding:9px 14px;border-radius:9px;cursor:pointer;font-weight:700}.p10-media img{display:block;max-width:100%;max-height:74vh;object-fit:contain;margin:auto}.p10-media.rotated .p10-media-view{display:flex;align-items:center;justify-content:center;height:74vh;overflow:hidden}.p10-media.rotated img{width:min(70vh,80vw);height:auto;max-width:none;max-height:none;transform:rotate(-90deg)}
+@media(max-width:820px){.p10-layout{display:block}.p10-side{position:sticky;top:76px;min-height:0;max-height:unset;border-radius:0;z-index:30;padding:8px 10px;display:flex;gap:5px;white-space:nowrap;overflow-x:auto}.p10-side small,.p10-side h3,.p10-side p,.p10-side hr{display:none}.p10-side a{padding:8px 10px;flex-shrink:0;margin:0}.p10-side a span{display:none}}
 </style>
 </head>
 <body>
@@ -193,7 +196,7 @@
         <p class="lead">Portafolio interactivo de prácticas de laboratorio. Integra fundamento bioquímico, evidencia experimental, resultados, discusión, aplicación clínica y repaso activo.</p>
         <div class="hero-actions practice-shortcuts">
     <a href="#p03" class="btn practice-btn practice-btn-03">Explorar Práctica 03 →</a>
-    <a href="#p04" class="btn practice-btn practice-btn-04">Explorar Práctica 04 →</a><a href="#p05" class="btn btn-primary">Explorar Práctica 05 →</a><a href="#p06" class="btn practice-btn practice-btn-06">Explorar Práctica 06 →</a><a href="#p07" class="btn practice-btn practice-btn-07">Explorar Práctica 07 →</a> <a href="#p08" class="btn btn-primary">Explorar Práctica 08 →</a> <a href="p10-preview.html" class="btn btn-primary">Explorar Práctica 10 →</a>
+    <a href="#p04" class="btn practice-btn practice-btn-04">Explorar Práctica 04 →</a><a href="#p05" class="btn btn-primary">Explorar Práctica 05 →</a><a href="#p06" class="btn practice-btn practice-btn-06">Explorar Práctica 06 →</a><a href="#p07" class="btn practice-btn practice-btn-07">Explorar Práctica 07 →</a> <a href="#p08" class="btn btn-primary">Explorar Práctica 08 →</a> <a href="#p10" class="btn btn-primary">Explorar Práctica 10 →</a>
   </div>
       </div>
       <aside class="identity-card reveal">
@@ -253,7 +256,7 @@
         </article>
 <article class="card practice-card reveal"><div><div style="display:flex;justify-content:space-between;gap:12px;align-items:start"><span class="tag">UNIDAD II · METABOLISMO DE LÍPIDOS</span><span class="status">Publicada</span></div>
 <div class="num">P08</div><h3>Perfil lipídico I</h3><p>Triglicéridos (GPO-PAP) y colesterol total (CHOD-PAP), seis registros de laboratorio, fotografías originales, 10 casos clínicos y 15 flashcards.</p></div><a class="btn btn-primary" href="#p08">Explorar Práctica 08 →</a></article>
-<article class="card practice-card reveal"><div><div style="display:flex;justify-content:space-between;gap:12px;align-items:start"><span class="tag">METABOLISMO NITROGENADO</span><span class="status">Publicada</span></div><div class="num">P10</div><h3>Función renal y metabolismo nitrogenado</h3><p>Creatinina, ácido úrico y urea/BUN: mesón interactivo, evidencia fotográfica, resultados del grupo, cálculos, discusión, 10 casos clínicos y 20 flashcards.</p></div><a class="btn btn-primary" href="p10-preview.html">Explorar Práctica 10 →</a></article>
+<article class="card practice-card reveal"><div><div style="display:flex;justify-content:space-between;gap:12px;align-items:start"><span class="tag">METABOLISMO NITROGENADO</span><span class="status">Publicada</span></div><div class="num">P10</div><h3>Función renal y metabolismo nitrogenado</h3><p>Creatinina y ácido úrico: mesón interactivo, evidencia fotográfica, resultados del grupo, calculadoras, discusión, 10 casos clínicos y 20 flashcards.</p></div><a class="btn btn-primary" href="#p10">Explorar Práctica 10 →</a></article>
       </div>
     </div>
   </section>
@@ -272,6 +275,7 @@
 <section class="practice-shell panel-section p08-shell" id="p08" data-panel-title="Práctica 08">
 <iframe id="p08Frame" class="p08-frame" src="p08-preview.html?embed=1&v=20261120-3" title="Práctica 08 · Perfil lipídico I" loading="eager"></iframe>
 </section>
+<section class="practice-shell panel-section p10-shell" id="p10" data-panel-title="Práctica 10"><div class="p10-layout"><aside class="p10-side" aria-label="Contenido de la práctica 10"><small>Bioquímica LabMed · P10</small><h3>Función renal</h3><p>Dos experimentos de laboratorio</p><hr><a href="#p10" data-p10-target="inicio" class="p10-active"><span>01</span>Presentación</a><a href="#p10-fundamentos" data-p10-target="fundamentos"><span>02</span>Fundamentos</a><a href="#p10-meson" data-p10-target="meson"><span>03</span>Mesón interactivo</a><a href="#p10-exp1" data-p10-target="exp1"><span>04</span>Creatinina</a><a href="#p10-exp2" data-p10-target="exp2"><span>05</span>Ácido úrico</a><a href="#p10-urea-teoria" data-p10-target="urea-teoria"><span>06</span>Urea · teoría</a><a href="#p10-discusion" data-p10-target="discusion"><span>07</span>Discusión y conclusiones</a><a href="#p10-casos" data-p10-target="casos"><span>08</span>Casos clínicos</a><a href="#p10-flashcards" data-p10-target="flashcards"><span>09</span>Flashcards</a><a href="#p10-bibliografia" data-p10-target="bibliografia"><span>10</span>Bibliografía</a></aside><iframe id="p10Frame" class="p10-frame" src="p10-preview.html?embed=1&amp;v=20261218-2" title="Práctica 10 · Bioquímica de la función renal" loading="eager"></iframe></div></section>
 <section class="practice-shell panel-section" id="p03" data-panel-title="Práctica 03">
     <div class="container practice-hero">
       <div class="meta"><span class="pill">P03</span><span class="pill">Unidad I</span><span class="pill">Glucosa</span><span class="pill">Bioquímica clínica</span></div>
@@ -652,7 +656,7 @@
 <article class="card global-practice-card reveal p08-tone"><div class="global-card-head"><div><span class="tag">P08</span><h3>Perfil lipídico y metabolismo de lípidos</h3></div><strong>10 casos</strong></div>
 <ol class="case-library-list"><li><span class="case-index">01</span><span>Hipertrigliceridemia</span></li><li><span class="case-index">02</span><span>Colesterol alto y riesgo familiar</span></li><li><span class="case-index">03</span><span>Control de calidad analítica</span></li><li><span class="case-index">04</span><span>Hipertrigliceridemia y pancreatitis</span></li><li><span class="case-index">05</span><span>Lípidos postprandiales</span></li><li><span class="case-index">06</span><span>Hipercolesterolemia familiar</span></li><li><span class="case-index">07</span><span>Hipotiroidismo y lípidos</span></li><li><span class="case-index">08</span><span>Diabetes y triglicéridos</span></li><li><span class="case-index">09</span><span>HDL y transporte reverso</span></li><li><span class="case-index">10</span><span>Estimación de LDL-C</span></li></ol>
 <a class="btn btn-primary" href="#p08-casos">Resolver casos de P08</a></article>
-<article class="card global-practice-card reveal p08-tone"><div class="global-card-head"><div><span class="tag">P10</span><h3>Función renal y metabolismo nitrogenado</h3></div><strong>10 casos</strong></div><p>Interpretación bioquímica de creatinina, uricemia, urea/BUN y limitaciones preanalíticas y analíticas.</p><a class="btn btn-primary" href="p10-preview.html#casos">Resolver casos de P10</a></article>
+<article class="card global-practice-card reveal p08-tone"><div class="global-card-head"><div><span class="tag">P10</span><h3>Función renal y metabolismo nitrogenado</h3></div><strong>10 casos</strong></div><p>Interpretación bioquímica de creatinina, uricemia, metabolismo nitrogenado y limitaciones analíticas.</p><a class="btn btn-primary" href="#p10-casos">Resolver casos de P10</a></article>
     </div>
   </div>
 </section>
@@ -668,7 +672,7 @@
       <button class="gchip" data-filter="P03">P03</button>
       <button class="gchip" data-filter="P04">P04</button>
       <button class="gchip" data-filter="P06">P06</button>
-      <a class="gchip" href="#p07-flashcards">P07 · 15 nuevas flashcards ↗</a> <a class="gchip" href="#p08-flashcards">P08 · 15 flashcards ↗</a> <a class="gchip" href="p10-preview.html#flashcards">P10 · 20 flashcards ↗</a>
+      <a class="gchip" href="#p07-flashcards">P07 · 15 nuevas flashcards ↗</a> <a class="gchip" href="#p08-flashcards">P08 · 15 flashcards ↗</a> <a class="gchip" href="#p10-flashcards">P10 · 20 flashcards ↗</a>
       <button class="gchip" data-filter="homeostasis">Homeostasis</button>
       <button class="gchip" data-filter="metodos">Métodos</button>
       <button class="gchip" data-filter="rinon">Riñón</button>
@@ -717,7 +721,7 @@ document.querySelectorAll('.hotspot').forEach(b=>b.addEventListener('click',()=>
 }));
 
 
-const panelIds=['inicio','practicas','casos','flashcards','p03','p04','p05','p06','p07','p08'];
+const panelIds=['inicio','practicas','casos','flashcards','p03','p04','p05','p06','p07','p08','p10'];
 const panelSections=panelIds.map(id=>document.getElementById(id)).filter(Boolean);
 
 function resizeP04Frame(){
@@ -751,8 +755,12 @@ function resizeP07Frame(){
   }catch(e){}
 }
 function resizeP08Frame(){const frame=document.getElementById('p08Frame');if(!frame)return;try{const d=frame.contentDocument;if(!d)return;const h=Math.max(d.documentElement.scrollHeight,d.body?d.body.scrollHeight:0,d.documentElement.offsetHeight,d.body?d.body.offsetHeight:0);if(h>1200&&h<100000)frame.style.height=(h+24)+'px';}catch(e){}}
+let pendingP10=null;
+function resizeP10(){const f=document.getElementById('p10Frame');try{const d=f.contentDocument,m=d.querySelector('main'),foot=d.querySelector('footer');if(m&&m.offsetHeight){let h=m.offsetHeight+(foot?.offsetHeight||0)+24;if(h>=500&&h<100000)f.style.height=h+'px'}}catch(e){}}
+function p10Jump(target='inicio',behavior='smooth'){target=target.replace(/^p10-?/,'')||'inicio';if(target==='exp3')target='urea-teoria';const f=document.getElementById('p10Frame');const side=document.querySelector('.p10-side');document.querySelectorAll('[data-p10-target]').forEach(a=>{let active=a.dataset.p10Target===target;a.classList.toggle('p10-active',active);if(active)a.setAttribute('aria-current','location');else a.removeAttribute('aria-current')});pendingP10=target;try{let el=f.contentDocument?.getElementById(target);if(!el||!el.getBoundingClientRect().height)return;resizeP10();let header=document.querySelector('body>header');let offset=(header?.getBoundingClientRect().height||76)+(innerWidth<=820?(side?.offsetHeight||0):0)+12;const top=f.getBoundingClientRect().top+scrollY+el.getBoundingClientRect().top-offset;window.scrollTo({top:Math.max(0,top),behavior});pendingP10=null}catch(e){}}
 function activatePanel(id,subId){
   panelSections.forEach(sec=>sec.classList.toggle('active',sec.id===id));
+  if(id==='p10'){setTimeout(()=>p10Jump(subId||'inicio'),150);return;}
   window.scrollTo({top:0,behavior:'smooth'});
   setTimeout(()=>{
     if((id==='p03'||id==='p05')&&subId){
@@ -794,6 +802,7 @@ function resolveTarget(hash){
   if(hash.startsWith('p06-'))return{panel:'p06',sub:hash};
   if(hash.startsWith('p07-'))return{panel:'p07',sub:hash};
   if(hash.startsWith('p08-'))return{panel:'p08',sub:hash};
+  if(hash.startsWith('p10-'))return{panel:'p10',sub:hash};
   return null;
 }
 document.querySelectorAll('a[href^="#"]').forEach(a=>a.addEventListener('click',e=>{
@@ -829,6 +838,11 @@ if(p06Frame)p06Frame.addEventListener('load',()=>{resizeP06Frame();setTimeout(re
 const p07Frame=document.getElementById('p07Frame');
 if(p07Frame)p07Frame.addEventListener('load',()=>{resizeP07Frame();setTimeout(resizeP07Frame,350);setTimeout(resizeP07Frame,1100);});
 const p08Frame=document.getElementById('p08Frame');if(p08Frame)p08Frame.addEventListener('load',()=>{resizeP08Frame();setTimeout(resizeP08Frame,350);setTimeout(resizeP08Frame,1100);});
+const p10Frame=document.getElementById('p10Frame');
+if(p10Frame)p10Frame.addEventListener('load',()=>{resizeP10();if(pendingP10&&document.getElementById('p10').classList.contains('active'))p10Jump(pendingP10,'auto')});
+window.addEventListener('message',e=>{if(e.origin!==location.origin||e.source!==p10Frame?.contentWindow)return;let d=e.data||{};if(d.type==='p10-height'){let h=Number(d.height);if(Number.isFinite(h)&&h>=500&&h<100000)p10Frame.style.height=h+'px';if(pendingP10&&document.getElementById('p10').classList.contains('active'))p10Jump(pendingP10,'auto')}else if(d.type==='p10-jump'){p10Jump(d.target);history.replaceState(null,'','#p10-'+d.target)}else if(d.type==='p10-photo'&&typeof d.src==='string'&&d.src.startsWith('data:image/')){let modal=document.getElementById('p10Media');modal.classList.toggle('rotated',!!d.rotate);document.getElementById('p10MediaTitle').textContent=d.title;document.getElementById('p10MediaImg').src=d.src;modal.showModal()}});
+const p10Media=document.createElement('dialog');p10Media.id='p10Media';p10Media.className='p10-media';p10Media.innerHTML='<div class="p10-media-head"><strong id="p10MediaTitle">Fotografía</strong><button type="button" id="p10MediaClose">Cerrar ×</button></div><div class="p10-media-view"><img id="p10MediaImg" alt="Evidencia ampliada"></div>';document.body.append(p10Media);document.getElementById('p10MediaClose').onclick=()=>p10Media.close();p10Media.addEventListener('click',e=>{if(e.target===p10Media)p10Media.close()});
+window.addEventListener('resize',resizeP10);
 const initialHash=window.location.hash.replace('#','');
 const initialTarget=resolveTarget(initialHash)||{panel:'inicio',sub:null};
 activatePanel(initialTarget.panel,initialTarget.sub);
